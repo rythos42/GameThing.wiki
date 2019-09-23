@@ -1,6 +1,16 @@
 # Terms
+* A _player_ is a person holding a device and playing the game.
+* A _character_ is a little game person who has a deck of cards and moves around a little game board.
 * The _casting character_ is the character using a particular card.
+* A _locked in character_ is the only character that can be moved or use cards this turn.
 * _Conditions_ are buffs or debuffs applied to a character for a length of time. Sometimes a number of turns, sometimes until the end of turn and sometimes until the next attack.
+
+# Game Play
+There is only PVP available at this time. The player who creates the match starts play first. Each player has 5 characters on their team, with a random assortment of classes, 8 card decks of cards depending on class, a hand of 4 random cards. 
+
+Each turn, a player picks a character to activate. Characters have 5 movement available and can play up to 2 of their 4 available cards. After a character has moved any distance or played any card, that character is _locked in_.
+
+The map is 30x30 squares, and teams are deployed randomly within a set rectangle near their side of the board.
 
 # Classes
 There are 3 character classes currently in the game: 

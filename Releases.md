@@ -1,3 +1,6 @@
+# Start
+Development was started around June 9th, 2019.
+
 # MVP
 The MVP contains the most basic core game play possible and is being released to get feedback on cards and general game design from trusted friends. It was initially released on August 28, 2019.
 

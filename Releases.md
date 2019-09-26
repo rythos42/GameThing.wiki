@@ -1,5 +1,5 @@
 # MVP
-Released on August 28, 2019. The MVP contains the most basic core game play possible and is being released to get feedback on cards and general game design from trusted friends. 
+The MVP contains the most basic core game play possible and is being released to get feedback on cards and general game design from trusted friends. 
 
 ## 1.05
 September 25th, 2019. 
@@ -21,7 +21,11 @@ September 22nd, 2019. Apparently I skipped 3. Fixed in this version:
 * Yet another refactoring of the rendering code to allow shading of activated characters. 
 
 ## 2
-September 20th, 2019. The initial release had issues with Proguard optimizing out some crucial methods.
+September 20th, 2019. 
+* Fixed issue whereby Proguard had optimizing out some crucial methods and the game was not playable through GPG.
+
+## 1
+August 28, 2019. Did not work at all. 
 
 # Start
 Development was started around June 9th, 2019.

@@ -12,6 +12,14 @@ Each turn, a player picks a character to activate. Characters have 5 movement av
 
 The map is 30x30 squares, and teams are deployed randomly within a set rectangle near their side of the board.
 
+## Unable to play card
+There are two situations where you will be unable to play a card, and the interface won't tell you.
+
+1. If you are playing a condition on a character that has that condition already applied.
+2. If you have been successfully targeted with Lame Taunt and have only a single target available.
+
+The second situation in particular will be hard to manage, as there is no indication of what your only valid target is. This is not a desirable situation and will be fixed when I have a chance!
+
 # Classes
 There are 3 character classes currently in the game: 
 

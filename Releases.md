@@ -13,11 +13,11 @@ September 25th, 2019.
 The last two updates came out of a play session where I one-shot a couple opponents, and had one character with 9 strength. 
 
 ## 4
-September 22nd, 2019. Apparently I skipped 3. Fixed in this version:
-* Exception when starting the app from a Google Play Games notification, because the game sprite content wasn't loaded before it tried to use it.
+September 22nd, 2019. Apparently I skipped 3.
+* Fixed exception when starting the app from a Google Play Games notification, because the game sprite content wasn't loaded before it tried to use it.
 * Showing the correct name for the Unicorn side.
 * Clearing selected character and selected card on game start (to improve testing experience)
-* Exception while tapping just outside of map, but within the offset value of the tiled map layers.
+* Fixed exception while tapping just outside of map, but within the offset value of the tiled map layers.
 * Yet another refactoring of the rendering code to allow shading of activated characters. 
 
 ## 2

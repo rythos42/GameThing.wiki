@@ -6,7 +6,7 @@
 * _Conditions_ are buffs or debuffs applied to a character for a length of time. Sometimes a number of turns, sometimes until the end of turn and sometimes until the next attack.
 
 # Game Play
-There is only PVP available at this time. The player who creates the match starts play first. Each player has 5 characters on their team, with a random assortment of classes, 8 card decks of cards depending on class, a hand of 4 random cards. 
+There is only PVP available at this time. The player who creates the match starts play first. Each player has 5 characters on their team (2 Apprentices, 2 Squires and 1 Pickpocket), 8 card decks of cards depending on class, a hand of 4 random cards. 
 
 Each turn, a player picks a character to activate. Characters have 5 movement available and can play up to 2 of their 4 available cards. After a character has moved any distance or played any card, that character is _locked in_.
 

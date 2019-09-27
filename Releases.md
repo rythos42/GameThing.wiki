@@ -1,6 +1,15 @@
 # MVP
 The MVP contains the most basic core game play possible and is being released to get feedback on cards and general game design from trusted friends. 
 
+## 1.06
+September 26th, 2019.
+* Double tap to move, in order to try to prevent accidental moves.
+* Double tap to cast, in order to try to prevent accidental casts.
+* Should show winner on game over now. I couldn't test it without playing an entire game. >.>
+* Added "Win Game" button in "Test Mode", to easily end a game.
+* Showing player class on the side panel
+* Changing team class ratio from "random" to "2 Squires, 2 Apprentices and 1 Pickpocket" in order to reduce balance variability for now.
+
 ## 1.05
 September 25th, 2019. 
 * Renamed "Start as Spaghetti" button to "Start as Tester" because it was a dumb and confusing name.

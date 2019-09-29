@@ -4,7 +4,7 @@ The MVP contains the most basic core game play possible and is being released to
 ## 1.07
 September 28th, 2019.
 * Removed the gradient on the static panels because it was annoying to code around and didn't look how I wanted it. Solid colour for now. :(
-* Fixed Awkward Distraction. Previously it would never have applied because the source character was always empty.
+* Fixed card Awkward Distraction. Previously it would never have applied because the source character was always empty.
 * Added a UI to show a log of game actions taken. 
 ** Long-tap on a row to see details, tap away to hide the details. 
 

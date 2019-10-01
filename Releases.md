@@ -1,6 +1,11 @@
 # MVP
 The MVP contains the most basic core game play possible and is being released to get feedback on cards and general game design from trusted friends. 
 
+## 1.08
+September 30th, 2019.
+* Showing conditions of the selected character, including the details if you long-tap on the icons.
+* Fixing error when tapping on a card that's over a player (I couldn't repro it, just fixed a random NullRef)
+
 ## 1.07
 September 28th, 2019.
 * Removed the gradient on the static panels because it was annoying to code around and didn't look how I wanted it. Solid colour for now. :(

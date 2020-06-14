@@ -1,15 +1,22 @@
 # Terms
 * A _player_ is a person holding a device and playing the game.
 * A _character_ is a little game person who has a deck of cards and moves around a little game board.
-* The _casting character_ is the character using a particular card.
+* The _playing character_ is the character using a particular card.
 * A _locked in character_ is the only character that can be moved or use cards this turn.
 * _Conditions_ are buffs or debuffs applied to a character for a length of time. Sometimes a number of turns, sometimes until the end of turn and sometimes until the next attack.
 
 # Game Play
 There is only PVP available at this time. The player who creates the match starts play first. Each player has 5 characters on their team (2 Apprentices, 2 Squires and 1 Pickpocket), 8 card decks of cards depending on class, a hand of 4 random cards. 
 
-Each turn, a player picks a character to activate. Characters have 5 movement available and can play up to 2 of their 4 available cards. After a character has moved any distance or played any card, that character is _locked in_.
+Each turn, a player picks a character to activate. Characters have 5 movement available and can play up to 2 of their 4 available cards. After a character has moved any distance or played any card, that character is _locked in_. 
 
+## Initiative Debuff
+Characters receive a 50% debuff to healing and damage immediately after they play, called an _initiative debuff_. This debuff is gradually lessened the more characters that go, until every possible character goes and your character can go again at 100% effectiveness. The point of this is to reduce the effect of last/first, and to provide some more nuances to choosing who's turn it is to play.
+
+## Miss Chance
+By default, there is a 2.5% chance of missing with any damaging card. Heal and conditions don't have a miss chance unless it is explicitly noted by the card.
+
+## Map
 The map is 30x30 squares, and teams are deployed randomly within a set rectangle near their side of the board.
 
 ## Unable to play card
@@ -32,6 +39,17 @@ Each character starts with 6 of the same cards, and 2 others based on their clas
 The Squire gains a stronger attack and a health buff.
 The Pickpocket gains 2 stronger attacks based on Agility.
 The Apprentice gains a card that does nothing (but which will have "meta" abilities in future releases) and a long range moderate damage attacker.
+
+# Ability Scores
+
+There are 6 ability scores:
+
+1. Strength, used entirely for damage of "physical" cards.
+2. Agility, used for damage in "physical" cards, and in the near future some cards hit chance.
+3. Intelligence, used entirely for damage of "magical" cards.
+4. Stamina, which reduces the effect of the initiative debuff. Stamina is applied in an asymptotic curve, so it gets less effective the more is applied.
+5. Evade, which increases the chance of damage missing entirely. Evade is applied in a quadratic curve, so it gets more effective the more is applied.
+6. Defense, which gives a decrease in damage caused. Defense is applied linearly, so more is as effective to apply as less.
 
 # Cards
 
